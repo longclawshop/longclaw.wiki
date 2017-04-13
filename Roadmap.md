@@ -11,4 +11,4 @@ Adding automated email notifications is also planned.
 
 ## v1.0
 
-First major release plans to add handling of customer models and enhancements to product modelling (requests, reviews etc).
+First major release plans to add handling of customer models and enhancements to product modelling (requests, reviews etc). This release should shore up any bugs and increase testing coverage, bringing longclaw out of 'beta' development and to a stable release
